@@ -8,6 +8,8 @@ A collection of mathematical projects exploring topics in complex analysis, geom
 
 **Report:** [`mobius-transformations/mobius-transformations-report.pdf`](mobius-transformations/mobius-transformations-report.pdf)
 
+**Group presentation:** [`mobius-transformations/group-presentation.pdf`](mobius-transformations/group-presentation.pdf)
+
 Co-authored with Luca Gambone-Smith (March 2026).
 
 This report studies Möbius transformations of the extended complex plane. It develops their geometric properties and matrix representation, examines fixed points and the cross-ratio, and classifies transformations as elliptic, hyperbolic, loxodromic, or parabolic. It also investigates the relationship between elliptic Möbius transformations and rotations of the Riemann sphere, with applications to conformal isometries in spherical and hyperbolic geometries.
@@ -26,7 +28,8 @@ This project investigates a geometrically decaying random walk in the plane, whe
 math-projects/
 ├── README.md
 ├── mobius-transformations/
-│   └── mobius-transformations-report.pdf
+│   ├── mobius-transformations-report.pdf
+│   └── group-presentation.pdf
 └── geometrically-decaying-random-walks/
     └── geometrically-decaying-random-walks-and-metric-spaces.pdf
 ```
