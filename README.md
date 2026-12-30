@@ -1,9 +1,5 @@
 # Math Projects
 
-A collection of mathematical projects exploring topics in complex analysis, geometry, probability, and metric spaces.
-
-## Projects
-
 ### 1. Möbius Transformations
 
 **Report:** [`mobius-transformations/mobius-transformations-report.pdf`](mobius-transformations/mobius-transformations-report.pdf)
